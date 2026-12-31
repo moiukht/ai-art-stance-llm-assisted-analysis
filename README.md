@@ -11,6 +11,7 @@ hand. The notebooks then answer the four research questions in the paper.
 
 ```
 README.md               this file
+demo.ipynb              quick look at the main results; runs on its own in a few seconds
 requirements.txt        Python packages needed
 config.py               all settings: subreddits, dates, sample sizes, model, seed (868)
 notebooks/
@@ -65,9 +66,6 @@ the notebooks in order with **Kernel -> Restart & Run All**:
 | 5 | Run notebook 03, then fill in `error_cause` in `gold_disagreements_to_review.xlsx` |
 | 6 | Run notebook 04 (labels all comments with Claude; 15-40 minutes) |
 | 7 | Run notebook 05 |
-
-Finished work is saved as it goes, so an interrupted download or labelling run continues where it
-stopped, and spreadsheets that are already filled in are never overwritten.
 
 
 ## Notes
