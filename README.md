@@ -12,6 +12,7 @@ hand. The notebooks then answer the four research questions in the paper.
 ```
 README.md               this file
 requirements.txt        Python packages needed
+demo.ipynb              quick look at the main results; runs on its own in a few seconds
 config.py               all settings: subreddits, dates, sample sizes, model, seed (868)
 notebooks/
   01_collect_and_prepare.ipynb   download, clean and sample comments; create the labelling sheets
