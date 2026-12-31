@@ -1,0 +1,4 @@
+subreddit,comments,threads,unique_authors,median_words,median_score,mean_score,pct_top_level
+DefendingAIArt,1500,531,906,30.5,2.0,3.7,50.4
+ArtistHate,1115,226,551,38.0,2.0,3.1,52.9
+aiwars,1500,791,933,29.0,1.0,1.8,29.4

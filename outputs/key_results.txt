@@ -1,0 +1,38 @@
+- r/DefendingAIArt: 13.9% of sampled comments were deleted or removed before analysis; 1500 comments from 531 threads analysed.
+- r/ArtistHate: 6.8% of sampled comments were deleted or removed before analysis; 1115 comments from 226 threads analysed.
+- r/aiwars: 5.0% of sampled comments were deleted or removed before analysis; 1500 comments from 791 threads analysed.
+- RQ1: argument-type distributions differ across communities, chi2(16, N=4115) = 176.6, p < .001, Cramer's V = 0.15 (small).
+- RQ1: r/DefendingAIArt over-uses: Identity (r = 9.5), Personal experience (r = 5.6); under-uses: Fear risk (r = -3.8), Art value (r = -3.0), Moral (r = -3.0).
+- RQ1: r/ArtistHate over-uses: Moral (r = 3.4), Fear risk (r = 2.9); under-uses: Identity (r = -3.5), Other (r = -2.3).
+- RQ1: r/aiwars over-uses: Other (r = 3.8), Art value (r = 3.4); under-uses: Identity (r = -6.3), Personal experience (r = -5.2).
+- RQ1 (argumentative comments only): chi2(12) = 152.5, p < .001, V = 0.18. NON_ARGUMENT share: r/DefendingAIArt 36%, r/ArtistHate 38%, r/aiwars 40%.
+- RQ1 robustness: on the gold items, LLM and human category shares differ on average by 1.1 pp (r/DefendingAIArt), 1.7 pp (r/ArtistHate), 1.1 pp (r/aiwars).
+- RQ2 r/DefendingAIArt: Kruskal-Wallis H(8) = 60.0, p < .001, epsilon^2 = 0.035 (argument types with n >= 15).
+- RQ2 r/ArtistHate: Kruskal-Wallis H(8) = 29.2, p < .001, epsilon^2 = 0.019 (argument types with n >= 15).
+- RQ2 r/aiwars: Kruskal-Wallis H(8) = 14.7, p = .065, epsilon^2 = 0.004 (argument types with n >= 15).
+- RQ2 r/DefendingAIArt: highest adjusted score = Identity (3.1), lowest = Other (1.5). Significantly different from Non argument: Economic (b = 0.30, p = .002), Identity (b = 0.31, p < .001), Personal experience (b = 0.25, p < .001).
+- RQ2 r/ArtistHate: highest adjusted score = Identity (2.8), lowest = Personal experience (1.6). Significantly different from Non argument: Moral (b = 0.34, p = .005), Fear risk (b = 0.21, p = .027), Identity (b = 0.34, p < .001).
+- RQ2 r/aiwars: highest adjusted score = Evidence (1.5), lowest = Moral (0.9).
+- RQ3: LLM vs human primary type kappa = 0.78 [0.72, 0.83], 82% raw agreement, macro-F1 = 0.75; stance kappa = 0.67.
+- RQ3: lenient agreement (primary matches primary or secondary) = 87%.
+- RQ3 error rate by Community: DefendingAIArt: 18% (n=80), ArtistHate: 24% (n=80), aiwars: 12% (n=80); chi-square (df=2) p = .178 (Holm = .888).
+- RQ3 error rate by Your primary type: ART_VALUE: 8% (n=37), ECONOMIC: 36% (n=14), EVIDENCE: 13% (n=23), FEAR_RISK: 67% (n=3), IDENTITY: 42% (n=26), MORAL: 21% (n=29), NON_ARGUMENT: 9% (n=76), OTHER: 27% (n=11), PERSONAL_EXPERIENCE: 14% (n=21); chi-square (df=8) p = .001 (Holm = .008).
+- RQ3 error rate by Sarcastic (your flag): NO: 17% (n=212), YES: 21% (n=28); Fisher exact p = .603 (Holm = 1.000).
+- RQ3 error rate by Needs context (your flag): NO: 0% (n=2), YES: 18% (n=238); Fisher exact p = 1.000 (Holm = 1.000).
+- RQ3 error rate by Your confidence: 1: 33% (n=6), 2: 21% (n=117), 3: 14% (n=117); chi-square (df=2) p = .187 (Holm = .888).
+- RQ3 error rate by LLM confidence: LOW: 43% (n=23), MEDIUM: 17% (n=162), HIGH: 9% (n=55); chi-square (df=2) p = .001 (Holm = .010).
+- RQ3 error rate by Comment length: short: 10% (n=83), medium: 26% (n=77), long: 19% (n=80); chi-square (df=2) p = .026 (Holm = .156).
+- RQ3 error rate by Top-level comment: False: 17% (n=138), True: 20% (n=102); Fisher exact p = .611 (Holm = 1.000).
+- RQ3 error typology: most common causes were Mixed argument (30%), Missing context (16%), Implicit claim (16%). In 4 cases the human label was judged wrong; counting those, agreement rises to 84%.
+- RQ4 stance mix r/DefendingAIArt: Pro-AI 57%, Anti-AI 9%, Neutral 34%.
+- RQ4 stance mix r/ArtistHate: Pro-AI 14%, Anti-AI 45%, Neutral 42%.
+- RQ4 stance mix r/aiwars: Pro-AI 35%, Anti-AI 23%, Neutral 42%.
+- RQ4 within r/aiwars: pro- and anti-AI commenters' argument mixes differ, chi2(8, N=864) = 59.8, p < .001, V = 0.26.
+- RQ4 home vs away, Pro-AI commenters: chi2(8, N=1376) = 85.6, p < .001, V = 0.25. Shifts: Evidence (less at home, r = -3.3); Fear risk (less at home, r = -2.0); Art value (less at home, r = -4.1); Identity (more at home, r = 5.9); Personal experience (more at home, r = 4.3); Other (less at home, r = -3.7).
+- RQ4 home vs away, Anti-AI commenters: chi2(8, N=836) = 20.9, p = .007, V = 0.16. Shifts: Art value (less at home, r = -2.2); Identity (more at home, r = 3.3).
+- RQ4 In r/aiwars, median score: pro-AI 1 (n=525) vs anti-AI 1 (n=339); Mann-Whitney U = 116920, p < .001, rank-biserial r = 0.31.
+- Robustness: RQ1 without LOW-confidence LLM labels (N=3537): chi2(16) = 149.6, p < .001, V = 0.145 (all labels: V = 0.146).
+- Robustness: in r/aiwars, pro-AI vs anti-AI with controls: b = 0.47 [0.34, 0.60], p < .001; median minutes after post: pro-AI 63, anti-AI 105.
+- Share of comments scoring above 1 in r/aiwars: Anti-AI 23% (77/339), Pro-AI 44% (229/525).
+- Author overlap, Pro-AI: 583 authors in r/DefendingAIArt, 373 in r/aiwars, 41 in both.
+- Author overlap, Anti-AI: 303 authors in r/ArtistHate, 263 in r/aiwars, 3 in both.

@@ -1,0 +1,4 @@
+subreddit,n,primary_kappa,primary_ci,primary_error_rate_%,stance_kappa,stance_error_rate_%
+DefendingAIArt,80,0.791,"[0.69, 0.89]",17.5,0.537,23.75
+ArtistHate,80,0.71,"[0.59, 0.81]",23.75,0.668,20.0
+aiwars,80,0.84,"[0.75, 0.92]",12.5,0.672,21.25

@@ -1,0 +1,6 @@
+{
+ "prompt_version": "v5",
+ "model": "claude-haiku-5-5",
+ "extra_examples": true,
+ "pilot_primary_kappa": 0.6409574468085106
+}

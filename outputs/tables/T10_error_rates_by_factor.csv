@@ -1,0 +1,28 @@
+factor,level,errors,n,error_rate_%
+Community,DefendingAIArt,14,80,17.5
+Community,ArtistHate,19,80,23.8
+Community,aiwars,10,80,12.5
+Your primary type,ART_VALUE,3,37,8.1
+Your primary type,ECONOMIC,5,14,35.7
+Your primary type,EVIDENCE,3,23,13.0
+Your primary type,FEAR_RISK,2,3,66.7
+Your primary type,IDENTITY,11,26,42.3
+Your primary type,MORAL,6,29,20.7
+Your primary type,NON_ARGUMENT,7,76,9.2
+Your primary type,OTHER,3,11,27.3
+Your primary type,PERSONAL_EXPERIENCE,3,21,14.3
+Sarcastic (your flag),NO,37,212,17.5
+Sarcastic (your flag),YES,6,28,21.4
+Needs context (your flag),NO,0,2,0.0
+Needs context (your flag),YES,43,238,18.1
+Your confidence,1,2,6,33.3
+Your confidence,2,25,117,21.4
+Your confidence,3,16,117,13.7
+LLM confidence,LOW,10,23,43.5
+LLM confidence,MEDIUM,28,162,17.3
+LLM confidence,HIGH,5,55,9.1
+Comment length,short,8,83,9.6
+Comment length,medium,20,77,26.0
+Comment length,long,15,80,18.8
+Top-level comment,False,23,138,16.7
+Top-level comment,True,20,102,19.6

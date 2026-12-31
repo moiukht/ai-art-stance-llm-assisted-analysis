@@ -1,0 +1,9 @@
+factor,test,p,p_holm
+Community,chi-square (df=2),0.1776,0.888
+Your primary type,chi-square (df=8),0.001,0.0081
+Sarcastic (your flag),Fisher exact,0.603,1.0
+Needs context (your flag),Fisher exact,1.0,1.0
+Your confidence,chi-square (df=2),0.1875,0.888
+LLM confidence,chi-square (df=2),0.0014,0.0096
+Comment length,chi-square (df=2),0.0259,0.1556
+Top-level comment,Fisher exact,0.611,1.0

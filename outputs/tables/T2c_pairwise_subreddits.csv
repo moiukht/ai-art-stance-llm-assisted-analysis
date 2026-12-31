@@ -1,0 +1,4 @@
+pair,chi2,dof,p,cramers_v,p_holm
+DefendingAIArt vs ArtistHate,78.0129,8,0.0,0.1727,0.0
+DefendingAIArt vs aiwars,134.8106,8,0.0,0.212,0.0
+ArtistHate vs aiwars,28.0111,8,0.0005,0.1035,0.0005
